@@ -1,0 +1,165 @@
+/* Kenyatta University Ajira Club - styles.css */
+
+/* Color palette inspired by Kenyan National Flag */
+:root {
+    --ku-black: #000000;
+    --ku-red: #be1e2d;
+    --ku-green: #006c35;
+    --ku-white: #ffffff;
+    --ku-tech-blue: #2196f3;
+    --ku-grey: #f5f5f5;
+}
+
+/* Global Styles */
+body {
+    background: linear-gradient(135deg, var(--ku-grey) 0%, var(--ku-white) 100%);
+    color: var(--ku-black);
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+img {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, var(--ku-black) 40%, var(--ku-red) 60%);
+    color: var(--ku-white);
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    background: var(--ku-green);
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem 0;
+}
+
+nav a {
+    color: var(--ku-white);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--ku-tech-blue);
+}
+
+/* Active page highlight */
+nav a.active {
+    color: var(--ku-red);
+    font-weight: 700;
+    border-bottom: 3px solid var(--ku-red);
+    padding-bottom: 2px;
+}
+
+/* Main Content */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: var(--ku-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    padding: 2rem;
+}
+
+/* Section Titles */
+h2 {
+    color: var(--ku-red);
+    border-left: 6px solid var(--ku-green);
+    padding-left: 0.7rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+/* Achievements, Events, Our Family Cards */
+.card {
+    background: var(--ku-grey);
+    border-left: 5px solid var(--ku-tech-blue);
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    padding: 1.2rem 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 16px rgba(33,150,243,0.12);
+}
+
+/* Google Forms Links */
+.form-link {
+    display: inline-block;
+    background: var(--ku-tech-blue);
+    color: var(--ku-white);
+    padding: 0.7rem 1.3rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0.5rem 0;
+    transition: background 0.2s;
+}
+
+.form-link:hover {
+    background: var(--ku-green);
+}
+
+/* Contacts Page */
+.contact-info {
+    background: var(--ku-black);
+    color: var(--ku-white);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+    font-size: 1.1rem;
+}
+
+.contact-info a {
+    color: var(--ku-tech-blue);
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background: var(--ku-black);
+    color: var(--ku-white);
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 3rem;
+    font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    main {
+        padding: 1rem;
+    }
+    header h1 {
+        font-size: 1.5rem;
+    }
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KU Ajira Club - Our Family</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+    
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav ul li a.active {
+            color: #64ffda;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        /* Committee Images */
+        .committee-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .committee-images img {
+            width: 200px;
+            height: auto;
+            border-radius: 10px;
+            object-fit: cover;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+        }
+
+        /* Leadership Team Grid */
+        .leadership-team {
+            margin-top: 40px;
+        }
+
+        .leadership-team .leader {
+            background: #f9f9f9;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .leadership-team .leader img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        .leadership-team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="our-family.html" class="active">Our Family</a></li>
+            <li><a href="contact.html">Contacts</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Our Family</h1>
+        
+        <section class="committee-section">
+            <h2>Current Interim Committee</h2>
+            <p>
+                The current interim committee has played a pivotal role in steering KU Ajira Club towards growth and excellence. Their dedication, teamwork, and innovative ideas have led to significant achievements and set a strong foundation for future committees. We appreciate their tireless efforts in organizing events, supporting members, and fostering a vibrant club culture.
+            </p>
+            <div class="committee-images">
+                <img src="images/interim1.jpg" alt="Interim Committee Member 1">
+                <img src="images/interim2.jpg" alt="Interim Committee Member 2">
+                <img src="images/interim3.jpg" alt="Interim Committee Member 3">
+            </div>
+        </section>
+
+        <section class="committee-section">
+            <h2>Past Committees</h2>
+            <p>
+                Over the years, KU Ajira Club has been served by various dedicated committees. Each has contributed uniquely to the club's legacy, organizing impactful events and supporting members. We honor and thank all past committees for their invaluable service.
+            </p>
+        </section>
+
+        <section class="excel-links">
+            <h2>Member Information Sheets</h2>
+            <ul>
+                <li><a href="sheets/2025-general-members.xlsx" target="_blank">2025 General Members Sheet</a></li>
+                <li><a href="sheets/2025-freshmen.xlsx" target="_blank">2025 Freshmen Sheet</a></li>
+                <li><a href="sheets/2026-freshmen.xlsx" target="_blank">2026 Freshmen Sheet</a></li>
+                <li><a href="sheets/2027-freshmen.xlsx" target="_blank">2027 Freshmen Sheet</a></li>
+                <li><a href="sheets/other-members.xlsx" target="_blank">Other Members Sheet</a></li>
+            </ul>
+        </section>
+
+        <!-- Patron & Leadership Team Section -->
+        <section class="leadership-team">
+            <h2>Our Patron & Leadership Team</h2>
+            <p>
+                Behind every successful club is a strong leadership team that provides guidance, direction, and support. 
+                Meet our dedicated patron and leaders who ensure the KU Ajira Club continues to grow and achieve its mission.
+            </p>
+
+            <div class="leader">
+                <img src="images/patron.jpg" alt="Club Patron">
+                <h3>Club Patron</h3>
+                <p>The Patron offers overall guidance, mentorship, and institutional support to ensure the club remains aligned with university policies and its long-term vision.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/trainer.jpg" alt="Institutional Trainer">
+                <h3>Institutional Trainer</h3>
+                <p>The Institutional Trainer equips members with digital skills, career knowledge, and professional insights to prepare them for opportunities in the digital economy.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/chairperson.jpg" alt="Club Chairperson">
+                <h3>Club Chairperson</h3>
+                <p>The Chairperson leads the club, coordinates activities, and ensures the team works together towards achieving common goals.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/vice-chair.jpg" alt="Vice Chairperson">
+                <h3>Vice Chairperson</h3>
+                <p>The Vice Chairperson supports the Chairperson and steps in when needed, ensuring smooth operations and member engagement.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/secretary.jpg" alt="Secretary">
+                <h3>Secretary</h3>
+                <p>The Secretary manages records, correspondence, and communication, ensuring information flows efficiently within the club.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/ass-secretary.jpg" alt="Assistant Secretary">
+                <h3>Assistant Secretary</h3>
+                <p>The Assistant Secretary supports the Secretary by handling documentation and communication when required.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/treasurer.jpg" alt="Treasurer">
+                <h3>Treasurer</h3>
+                <p>The Treasurer manages the club’s finances, maintains accountability, and ensures proper budgeting for activities and events.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/organising.jpg" alt="Organising Secretary">
+                <h3>Organising Secretary</h3>
+                <p>The Organising Secretary coordinates club activities, ensures smooth logistics, and oversees event planning.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/ass-organising.jpg" alt="Assistant Organising Secretary">
+                <h3>Assistant Organising Secretary</h3>
+                <p>The Assistant Organising Secretary supports in planning and executing events, ensuring no detail is overlooked.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/brands.jpg" alt="Brands Secretary">
+                <h3>Brands Secretary</h3>
+                <p>The Brands Secretary focuses on building the club’s image, partnerships, and brand presence both online and offline.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/ass-brands.jpg" alt="Assistant Brands Secretary">
+                <h3>Assistant Brands Secretary</h3>
+                <p>The Assistant Brands Secretary supports branding efforts, helping create visibility and strengthening partnerships.</p>
+            </div>
+
+            <div class="leader">
+                <img src="images/communications.jpg" alt="Communications Secretary">
+                <h3>Communications Secretary</h3>
+                <p>The Communications Secretary manages media, publicity, and information sharing, ensuring the club stays connected with members and the community.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Kenyatta University Ajira Club. All rights reserved.</p>
+    </footer>
+</body>
+</html>
